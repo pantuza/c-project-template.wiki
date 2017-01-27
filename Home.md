@@ -1,0 +1,14 @@
+# C Project Template
+
+Every C project has a lazy start by creating lots of command line parsers, Makefiles, help and usage messages.
+**C project template** aims to take you to the solution point! The point you write the code that solves your problem.
+
+
+***
+
+## Wiki index
+
+1. Get started
+2. How it works
+3. What is included
+4. Examples
