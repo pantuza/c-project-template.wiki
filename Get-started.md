@@ -1,4 +1,3 @@
-# Get started
 
 To use **C project template** your need to follow the following steps:
 
