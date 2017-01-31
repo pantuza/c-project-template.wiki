@@ -10,5 +10,5 @@ Every C project has a lazy start by creating lots of command line parsers, Makef
 
 1. [Get started](https://github.com/pantuza/c-project-template/wiki/Get-started)
 2. How it works
-3. What is included
+3. [What is included](https://github.com/pantuza/c-project-template/wiki/What-is-included)
 4. Examples
