@@ -9,7 +9,7 @@ Every C project has a lazy start by creating lots of command line parsers, Makef
 ## Wiki index
 
 1. [Get started](https://github.com/pantuza/c-project-template/wiki/Get-started)
-2. How it works
+2. [How it works](https://github.com/pantuza/c-project-template/wiki/How-it-works)
 3. [What is included](https://github.com/pantuza/c-project-template/wiki/What-is-included)
 4. [How to check if new project is ready to go](https://github.com/pantuza/c-project-template/wiki/How-to-check-the-new-project)
 * [Makefile target rules](https://github.com/pantuza/c-project-template/wiki/Makefile-rules)
