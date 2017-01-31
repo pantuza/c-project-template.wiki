@@ -8,8 +8,11 @@ To use **C project template** your need to follow the following steps:
 ### Change the project.conf file
 This file contains all necessary variable to configure your project.
 Just open it with your favorite text editor and change variables.
-`cd c-project-template`
-`vim project.conf`
+
+```bash
+cd c-project-template
+vim project.conf
+```
 
 ### Start your new C project
 `make start`
