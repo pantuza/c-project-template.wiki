@@ -21,3 +21,5 @@ vim project.conf
 ***
 
 Just refer to your project directory and test it by running make tests!
+
+We have a page that explains [how to check if everything is ok](https://github.com/pantuza/c-project-template/wiki/How-to-check-the-new-project) with your bare new project
